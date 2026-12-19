@@ -1,7 +1,7 @@
 <div align="center">
 
 # Programs, Devices and Specs
-This is the stuff I use to make videos on YouTube.
+Here is my entire setup in a single GitHub repo
 
 <br>
 
