@@ -1,7 +1,7 @@
 <div align="center">
 
 # Programs, Devices and Specs
-Here is my entire setup in a single GitHub repo
+Here is my entire setup in a single GitHub repo!
 
 <br>
 
