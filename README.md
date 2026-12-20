@@ -28,7 +28,7 @@ Here is my entire setup in a single GitHub repo!
 | **STORAGE** | Kingston NV3 NVMe PCIe 4.0 Internal SSD 1TB M.2 2280-SNV3S/1000G |
 | **GPU** | Gigabyte Radeon RX 7600 GAMING OC 8G Graphics Card - 8GB GDDR6, 128bit, PCI-E 4.0, 2755 MHz Core Clock, 2 x DisplayPort, 2 x HDMI |
 | **POWER SUPPLY** | MSI MAG A650BN |
-| **OPERATING SYSTEM** | Windows 11, version 26H2 |
+| **OPERATING SYSTEM** | Windows 10, version 21H2 |
 
 <br>
 
@@ -39,7 +39,7 @@ Here is my entire setup in a single GitHub repo!
 | **Adobe Animate 2022** | Animating |
 | **Adobe Premiere 2022** | Editing |
 | **Adobe Photoshop 2022** | Thumbnail |
-| **Adobe Animate 2022** | Script |
+| **Google Docs** | Script |
 
 <br>
 
